@@ -1,0 +1,14 @@
+[Virtual Environments using uv package]
+create a project and do uv init
+then it will create a venv for you or you can create ur own
+uv package is much faster than venv
+
+[Virtual Environments using venv]
+to create virtual environment --> python -m venv pytorch_venv
+to activate virtual environment --> .\pytorch_venv\Scripts\activate 
+
+
+[Jupyter Notebook]
+to open jupyter notebook terminal --> "jupyter notebook"
+
+
